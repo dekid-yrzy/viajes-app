@@ -1,44 +1,170 @@
 {
-  "generado": "2026-11-28T18:57:36Z",
+  "generado": "2026-11-29T19:14:05Z",
   "estadia_dias": 17,
-  "completo": false,
+  "completo": true,
   "fechas": {
-    "2027-03-01": {
-      "regreso": "2027-03-18",
-      "monto": 729.0,
-      "clp": 756636,
-      "nivel": "typical"
-    },
     "2027-03-02": {
       "regreso": "2027-03-19",
       "monto": 729.0,
-      "clp": 756636,
+      "clp": 758415,
+      "nivel": "typical"
+    },
+    "2027-03-03": {
+      "regreso": "2027-03-20",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-04": {
+      "regreso": "2027-03-21",
+      "monto": 695.0,
+      "clp": 723043,
       "nivel": "typical"
     },
     "2027-03-05": {
       "regreso": "2027-03-22",
       "monto": 695.0,
-      "clp": 721347,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-06": {
+      "regreso": "2027-03-23",
+      "monto": 695.0,
+      "clp": 723043,
       "nivel": "typical"
     },
     "2027-03-07": {
       "regreso": "2027-03-24",
       "monto": 695.0,
-      "clp": 721347,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-08": {
+      "regreso": "2027-03-25",
+      "monto": 695.0,
+      "clp": 723043,
       "nivel": "typical"
     },
     "2027-03-09": {
       "regreso": "2027-03-26",
       "monto": 695.0,
-      "clp": 721347,
+      "clp": 723043,
       "nivel": "typical"
     },
     "2027-03-10": {
       "regreso": "2027-03-27",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-11": {
+      "regreso": "2027-03-28",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-12": {
+      "regreso": "2027-03-29",
+      "monto": 729.0,
+      "clp": 758415,
+      "nivel": "typical"
+    },
+    "2027-03-13": {
+      "regreso": "2027-03-30",
+      "monto": 709.0,
+      "clp": 737608,
+      "nivel": "typical"
+    },
+    "2027-03-14": {
+      "regreso": "2027-03-31",
+      "monto": 764.0,
+      "clp": 794827,
+      "nivel": "typical"
+    },
+    "2027-03-15": {
+      "regreso": "2027-04-01",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-16": {
+      "regreso": "2027-04-02",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-17": {
+      "regreso": "2027-04-03",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-18": {
+      "regreso": "2027-04-04",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-20": {
+      "regreso": "2027-04-06",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-21": {
+      "regreso": "2027-04-07",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-22": {
+      "regreso": "2027-04-08",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-23": {
+      "regreso": "2027-04-09",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-24": {
+      "regreso": "2027-04-10",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-26": {
+      "regreso": "2027-04-12",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-27": {
+      "regreso": "2027-04-13",
+      "monto": 695.0,
+      "clp": 723043,
+      "nivel": "typical"
+    },
+    "2027-03-28": {
+      "regreso": "2027-04-14",
       "monto": 660.0,
-      "clp": 685021,
+      "clp": 686631,
+      "nivel": "typical"
+    },
+    "2027-03-29": {
+      "regreso": "2027-04-15",
+      "monto": 659.0,
+      "clp": 685591,
+      "nivel": "typical"
+    },
+    "2027-03-30": {
+      "regreso": "2027-04-16",
+      "monto": 659.0,
+      "clp": 685591,
       "nivel": "typical"
     }
   },
-  "errores": 7
+  "errores": 4
 }
