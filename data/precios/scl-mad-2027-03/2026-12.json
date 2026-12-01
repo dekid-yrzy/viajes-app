@@ -1,0 +1,37 @@
+{
+  "viaje_id": "scl-mad-2027-03",
+  "observaciones": [
+    {
+      "capturado": "2026-12-01T00:04:56Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 710.0,
+        "moneda": "USD",
+        "clp": 733870
+      },
+      "escalas": 0,
+      "duracion_min": 780,
+      "aerolineas": [
+        "LATAM"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "MAD",
+          "salida": "2027-03-05 21:05",
+          "llegada": "2027-03-06 14:05",
+          "aerolinea": "LATAM",
+          "vuelo": "LA 706"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": null,
+      "rango_tipico": null
+    }
+  ]
+}
