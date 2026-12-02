@@ -49,6 +49,55 @@
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA3agcIARIDU0NMcgcIARIDTlJUGh4SCjIwMjctMDMtMjRqBwgBEgNOUlRyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
       "nivel": null,
       "rango_tipico": null
+    },
+    {
+      "capturado": "2026-12-02T09:00:43Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-07",
+      "regreso": "2027-03-24",
+      "origen": "SCL",
+      "destino": "NRT",
+      "precio": {
+        "monto": 1907.0,
+        "moneda": "USD",
+        "clp": 1974965
+      },
+      "escalas": 2,
+      "duracion_min": 2185,
+      "aerolineas": [
+        "LATAM",
+        "Qatar Airways"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "GRU",
+          "salida": "2027-03-07 11:30",
+          "llegada": "2027-03-07 15:30",
+          "aerolinea": "LATAM",
+          "vuelo": "LA 750"
+        },
+        {
+          "origen": "GRU",
+          "destino": "DOH",
+          "salida": "2027-03-07 20:25",
+          "llegada": "2027-03-08 16:10",
+          "aerolinea": "Qatar Airways",
+          "vuelo": "QR 780"
+        },
+        {
+          "origen": "DOH",
+          "destino": "NRT",
+          "salida": "2027-03-08 20:15",
+          "llegada": "2027-03-09 11:55",
+          "aerolinea": "Qatar Airways",
+          "vuelo": "QR 808"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA3agcIARIDU0NMcgcIARIDTlJUGh4SCjIwMjctMDMtMjRqBwgBEgNOUlRyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": null,
+      "rango_tipico": null
     }
   ]
 }

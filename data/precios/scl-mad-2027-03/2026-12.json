@@ -32,6 +32,41 @@
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
       "nivel": null,
       "rango_tipico": null
+    },
+    {
+      "capturado": "2026-12-02T09:00:43Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 808.0,
+        "moneda": "USD",
+        "clp": 836797
+      },
+      "escalas": 0,
+      "duracion_min": 780,
+      "aerolineas": [
+        "LATAM"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "MAD",
+          "salida": "2027-03-05 16:00",
+          "llegada": "2027-03-06 09:00",
+          "aerolinea": "LATAM",
+          "vuelo": "LA 708"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": "typical",
+      "rango_tipico": [
+        650,
+        960
+      ]
     }
   ]
 }
