@@ -238,6 +238,62 @@
         650,
         950
       ]
+    },
+    {
+      "capturado": "2026-12-06T19:16:44Z",
+      "fuente": "travelpayouts",
+      "salida": "2027-03-11",
+      "regreso": "2027-03-26",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 730,
+        "moneda": "USD",
+        "clp": 749053
+      },
+      "escalas": 0,
+      "duracion_min": 1560,
+      "aerolineas": [
+        "IB"
+      ],
+      "self_transfer": false,
+      "tramos": [],
+      "enlace": "https://www.aviasales.com/search/SCL1103MAD26031?t=IB18047262001804786200000760SCLMAD18060660001806099600000800MADSCL_8821dc64bfc1023941d8c2edf9294c28_60432&search_date=03122026&expected_price_uuid=01a23dfc-33d2-8040-695c-3c5ea358bcd2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=df4h7gxLp8gm-irdoA6OUQ&expected_price_source=share&expected_price_currency=usd&expected_price=730"
+    },
+    {
+      "capturado": "2026-12-06T19:16:44Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 795.0,
+        "moneda": "USD",
+        "clp": 815749
+      },
+      "escalas": 0,
+      "duracion_min": 780,
+      "aerolineas": [
+        "LATAM"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "MAD",
+          "salida": "2027-03-05 16:00",
+          "llegada": "2027-03-06 09:00",
+          "aerolinea": "LATAM",
+          "vuelo": "LA 708"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": "typical",
+      "rango_tipico": [
+        650,
+        950
+      ]
     }
   ]
 }
