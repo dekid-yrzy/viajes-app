@@ -1,5 +1,5 @@
 {
-  "ultima_corrida": "2026-12-08T00:31:28Z",
+  "ultima_corrida": "2026-12-08T22:24:22Z",
   "tipos_cambio": "er-api",
   "fuentes": {
     "travelpayouts": {
@@ -15,11 +15,11 @@
       "detalle": ""
     },
     "telegram": {
-      "estado": "ok",
+      "estado": "sin_alertas",
       "detalle": ""
     },
     "email": {
-      "estado": "ok",
+      "estado": "sin_alertas",
       "detalle": ""
     }
   },
@@ -62,7 +62,7 @@
       "fuente_en_vivo": "serpapi"
     }
   },
-  "alertas_nuevas": 1,
+  "alertas_nuevas": 0,
   "errores": [
     {
       "fecha": "2026-11-11T12:04:21Z",
