@@ -116,6 +116,26 @@
         "email",
         "app"
       ]
+    },
+    {
+      "viaje_id": "scl-mad-2027-03",
+      "tipo": "caida_pct",
+      "fuente": "en_vivo",
+      "precio_usd": 557.0,
+      "precio_clp": 575052,
+      "referencia_usd": 775.0,
+      "referencia_clp": 800118,
+      "costo_total_clp": 635052,
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "motivo": "Bajó 28 % respecto de la mediana de 7 días (US$775,00 → US$557,00)",
+      "id": "scl-mad-2027-03-caida_pct-2026-12-08T00:31:28Z",
+      "fecha": "2026-12-08T00:31:28Z",
+      "canales_enviados": [
+        "telegram",
+        "email",
+        "app"
+      ]
     }
   ]
 }

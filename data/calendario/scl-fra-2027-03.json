@@ -1,146 +1,122 @@
 {
-  "generado": "2026-12-06T19:16:44Z",
+  "generado": "2026-12-08T00:31:28Z",
   "estadia_dias": 17,
   "completo": false,
   "fechas": {
+    "2027-03-01": {
+      "regreso": "2027-03-18",
+      "monto": 963.0,
+      "clp": 994211,
+      "nivel": "typical"
+    },
     "2027-03-02": {
       "regreso": "2027-03-19",
-      "monto": 920.0,
-      "clp": 944012,
+      "monto": 968.0,
+      "clp": 999373,
+      "nivel": "typical"
+    },
+    "2027-03-03": {
+      "regreso": "2027-03-20",
+      "monto": 1148.0,
+      "clp": 1185207,
       "nivel": "typical"
     },
     "2027-03-04": {
       "regreso": "2027-03-21",
-      "monto": 920.0,
-      "clp": 944012,
+      "monto": 968.0,
+      "clp": 999373,
       "nivel": "typical"
     },
     "2027-03-05": {
       "regreso": "2027-03-22",
-      "monto": 943.0,
-      "clp": 967612,
+      "monto": 983.0,
+      "clp": 1014859,
       "nivel": "typical"
     },
     "2027-03-06": {
       "regreso": "2027-03-23",
-      "monto": 919.0,
-      "clp": 942986,
+      "monto": 963.0,
+      "clp": 994211,
       "nivel": "typical"
     },
     "2027-03-07": {
       "regreso": "2027-03-24",
-      "monto": 944.0,
-      "clp": 968638,
+      "monto": 959.0,
+      "clp": 990081,
+      "nivel": "typical"
+    },
+    "2027-03-09": {
+      "regreso": "2027-03-26",
+      "monto": 968.0,
+      "clp": 999373,
       "nivel": "typical"
     },
     "2027-03-10": {
       "regreso": "2027-03-27",
-      "monto": 994.0,
-      "clp": 1019943,
+      "monto": 991.0,
+      "clp": 1023118,
       "nivel": "typical"
     },
     "2027-03-11": {
       "regreso": "2027-03-28",
-      "monto": 954.0,
-      "clp": 978899,
+      "monto": 959.0,
+      "clp": 990081,
       "nivel": "typical"
     },
-    "2027-03-13": {
-      "regreso": "2027-03-30",
-      "monto": 1077.0,
-      "clp": 1105110,
+    "2027-03-12": {
+      "regreso": "2027-03-29",
+      "monto": 1064.0,
+      "clp": 1098484,
       "nivel": "typical"
     },
     "2027-03-14": {
       "regreso": "2027-03-31",
-      "monto": 1101.0,
-      "clp": 1129736,
+      "monto": 1100.0,
+      "clp": 1135651,
       "nivel": "typical"
     },
     "2027-03-15": {
       "regreso": "2027-04-01",
-      "monto": 954.0,
-      "clp": 978899,
+      "monto": 959.0,
+      "clp": 990081,
       "nivel": "typical"
     },
     "2027-03-17": {
       "regreso": "2027-04-03",
-      "monto": 946.0,
-      "clp": 970691,
+      "monto": 951.0,
+      "clp": 981822,
       "nivel": "typical"
     },
     "2027-03-18": {
       "regreso": "2027-04-04",
-      "monto": 1059.0,
-      "clp": 1086640,
+      "monto": 993.0,
+      "clp": 1025183,
       "nivel": "typical"
     },
-    "2027-03-19": {
-      "regreso": "2027-04-05",
-      "monto": 1039.0,
-      "clp": 1066118,
-      "nivel": "typical"
-    },
-    "2027-03-21": {
-      "regreso": "2027-04-07",
-      "monto": 946.0,
-      "clp": 970691,
+    "2027-03-20": {
+      "regreso": "2027-04-06",
+      "monto": 985.0,
+      "clp": 1016924,
       "nivel": "typical"
     },
     "2027-03-22": {
       "regreso": "2027-04-08",
-      "monto": 954.0,
-      "clp": 978899,
-      "nivel": "typical"
-    },
-    "2027-03-24": {
-      "regreso": "2027-04-10",
-      "monto": 963.0,
-      "clp": 988134,
+      "monto": 959.0,
+      "clp": 990081,
       "nivel": "typical"
     },
     "2027-03-25": {
       "regreso": "2027-04-11",
-      "monto": 1018.0,
-      "clp": 1044570,
-      "nivel": "typical"
-    },
-    "2027-03-26": {
-      "regreso": "2027-04-12",
-      "monto": 997.0,
-      "clp": 1023022,
-      "nivel": "typical"
-    },
-    "2027-03-27": {
-      "regreso": "2027-04-13",
-      "monto": 954.0,
-      "clp": 978899,
+      "monto": 1024.0,
+      "clp": 1057188,
       "nivel": "typical"
     },
     "2027-03-28": {
       "regreso": "2027-04-14",
-      "monto": 1080.0,
-      "clp": 1108188,
-      "nivel": "typical"
-    },
-    "2027-03-29": {
-      "regreso": "2027-04-15",
-      "monto": 1077.0,
-      "clp": 1105110,
-      "nivel": "typical"
-    },
-    "2027-03-30": {
-      "regreso": "2027-04-16",
-      "monto": 1059.0,
-      "clp": 1086640,
-      "nivel": "typical"
-    },
-    "2027-03-31": {
-      "regreso": "2027-04-17",
-      "monto": 979.0,
-      "clp": 1004552,
+      "monto": 1085.0,
+      "clp": 1120165,
       "nivel": "typical"
     }
   },
-  "errores": 8
+  "errores": 12
 }
