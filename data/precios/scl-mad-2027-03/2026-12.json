@@ -358,6 +358,70 @@
         650,
         960
       ]
+    },
+    {
+      "capturado": "2026-12-10T01:30:29Z",
+      "fuente": "travelpayouts",
+      "salida": "2027-03-11",
+      "regreso": "2027-03-26",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 730,
+        "moneda": "USD",
+        "clp": 750338
+      },
+      "escalas": 0,
+      "duracion_min": 1560,
+      "aerolineas": [
+        "IB"
+      ],
+      "self_transfer": false,
+      "tramos": [],
+      "enlace": "https://www.aviasales.com/search/SCL1103MAD26031?t=IB18047262001804786200000760SCLMAD18060660001806099600000800MADSCL_8821dc64bfc1023941d8c2edf9294c28_60432&search_date=03122026&expected_price_uuid=01a23dfc-33d2-8040-695c-3c5ea358bcd2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=df4h7gxLp8gm-irdoA6OUQ&expected_price_source=share&expected_price_currency=usd&expected_price=730"
+    },
+    {
+      "capturado": "2026-12-10T01:30:29Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 627.0,
+        "moneda": "USD",
+        "clp": 644468
+      },
+      "escalas": 1,
+      "duracion_min": 1030,
+      "aerolineas": [
+        "Avianca"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "BOG",
+          "salida": "2027-03-05 16:15",
+          "llegada": "2027-03-05 20:20",
+          "aerolinea": "Avianca",
+          "vuelo": "AV 116"
+        },
+        {
+          "origen": "BOG",
+          "destino": "MAD",
+          "salida": "2027-03-05 21:50",
+          "llegada": "2027-03-06 13:25",
+          "aerolinea": "Avianca",
+          "vuelo": "AV 10"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": "low",
+      "rango_tipico": [
+        650,
+        960
+      ]
     }
   ]
 }

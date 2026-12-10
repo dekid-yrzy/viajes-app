@@ -1,5 +1,5 @@
 {
-  "ultima_corrida": "2026-12-08T22:24:22Z",
+  "ultima_corrida": "2026-12-10T01:30:29Z",
   "tipos_cambio": "er-api",
   "fuentes": {
     "travelpayouts": {
@@ -25,7 +25,7 @@
   },
   "serpapi_uso": {
     "mes": "2026-12",
-    "usadas": 21
+    "usadas": 24
   },
   "viajes": {
     "scl-fra-2027-03": {
