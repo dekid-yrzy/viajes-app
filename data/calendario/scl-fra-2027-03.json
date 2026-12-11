@@ -1,62 +1,38 @@
 {
-  "generado": "2026-12-10T01:30:29Z",
+  "generado": "2026-12-11T04:24:38Z",
   "estadia_dias": 17,
   "completo": false,
   "fechas": {
     "2027-03-01": {
       "regreso": "2027-03-18",
-      "monto": 927.0,
-      "clp": 952826,
-      "nivel": "typical"
-    },
-    "2027-03-02": {
-      "regreso": "2027-03-19",
-      "monto": 952.0,
-      "clp": 978523,
+      "monto": 931.0,
+      "clp": 958083,
       "nivel": "typical"
     },
     "2027-03-03": {
       "regreso": "2027-03-20",
-      "monto": 1098.0,
-      "clp": 1128590,
+      "monto": 1173.0,
+      "clp": 1207123,
       "nivel": "typical"
     },
-    "2027-03-04": {
-      "regreso": "2027-03-21",
-      "monto": 930.0,
-      "clp": 955910,
+    "2027-03-05": {
+      "regreso": "2027-03-22",
+      "monto": 956.0,
+      "clp": 983810,
       "nivel": "typical"
     },
-    "2027-03-06": {
-      "regreso": "2027-03-23",
-      "monto": 929.0,
-      "clp": 954882,
+    "2027-03-07": {
+      "regreso": "2027-03-24",
+      "monto": 956.0,
+      "clp": 983810,
       "nivel": "typical"
     },
     "2027-03-08": {
       "regreso": "2027-03-25",
-      "monto": 929.0,
-      "clp": 954882,
-      "nivel": "typical"
-    },
-    "2027-03-10": {
-      "regreso": "2027-03-27",
-      "monto": 1003.0,
-      "clp": 1030944,
-      "nivel": "typical"
-    },
-    "2027-03-12": {
-      "regreso": "2027-03-29",
-      "monto": 1101.0,
-      "clp": 1131674,
-      "nivel": "typical"
-    },
-    "2027-03-13": {
-      "regreso": "2027-03-30",
-      "monto": 1081.0,
-      "clp": 1111117,
+      "monto": 931.0,
+      "clp": 958083,
       "nivel": "typical"
     }
   },
-  "errores": 7
+  "errores": 6
 }

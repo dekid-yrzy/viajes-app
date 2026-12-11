@@ -422,6 +422,49 @@
         650,
         960
       ]
+    },
+    {
+      "capturado": "2026-12-11T04:24:38Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 756.0,
+        "moneda": "USD",
+        "clp": 777992
+      },
+      "escalas": 1,
+      "duracion_min": 1055,
+      "aerolineas": [
+        "Avianca"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "BOG",
+          "salida": "2027-03-05 01:50",
+          "llegada": "2027-03-05 05:55",
+          "aerolinea": "Avianca",
+          "vuelo": "AV 240"
+        },
+        {
+          "origen": "BOG",
+          "destino": "MAD",
+          "salida": "2027-03-05 07:50",
+          "llegada": "2027-03-05 23:25",
+          "aerolinea": "Avianca",
+          "vuelo": "AV 46"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": "typical",
+      "rango_tipico": [
+        640,
+        950
+      ]
     }
   ]
 }
