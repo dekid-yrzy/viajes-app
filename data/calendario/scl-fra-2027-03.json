@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T04:24:38Z",
+  "generado": "2026-12-12T04:12:05Z",
   "estadia_dias": 17,
   "completo": false,
   "fechas": {
@@ -11,28 +11,22 @@
     },
     "2027-03-03": {
       "regreso": "2027-03-20",
-      "monto": 1173.0,
-      "clp": 1207123,
+      "monto": 1086.0,
+      "clp": 1117592,
       "nivel": "typical"
     },
     "2027-03-05": {
       "regreso": "2027-03-22",
-      "monto": 956.0,
-      "clp": 983810,
+      "monto": 955.0,
+      "clp": 982781,
       "nivel": "typical"
     },
-    "2027-03-07": {
-      "regreso": "2027-03-24",
-      "monto": 956.0,
-      "clp": 983810,
-      "nivel": "typical"
-    },
-    "2027-03-08": {
-      "regreso": "2027-03-25",
+    "2027-03-06": {
+      "regreso": "2027-03-23",
       "monto": 931.0,
       "clp": 958083,
       "nivel": "typical"
     }
   },
-  "errores": 6
+  "errores": 5
 }
