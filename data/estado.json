@@ -1,5 +1,5 @@
 {
-  "ultima_corrida": "2026-12-13T02:55:19Z",
+  "ultima_corrida": "2026-12-14T02:28:59Z",
   "tipos_cambio": "mindicador",
   "fuentes": {
     "travelpayouts": {
@@ -11,8 +11,8 @@
       "detalle": ""
     },
     "fast_flights": {
-      "estado": "ok",
-      "detalle": ""
+      "estado": "error",
+      "detalle": "calendario abortado: RuntimeError: No flights found:\n# Verifying your request...\n\nPlease wait while we verify your session.\n"
     },
     "telegram": {
       "estado": "sin_alertas",
@@ -25,7 +25,7 @@
   },
   "serpapi_uso": {
     "mes": "2026-12",
-    "usadas": 33
+    "usadas": 36
   },
   "viajes": {
     "scl-fra-2027-03": {
@@ -86,6 +86,12 @@
       "fecha": "2026-12-12T04:12:05Z",
       "fuente": "fast_flights",
       "viaje_id": "scl-nrt-2027-03",
+      "mensaje": "calendario abortado: RuntimeError: No flights found:\n# Verifying your request...\n\nPlease wait while we verify your session.\n"
+    },
+    {
+      "fecha": "2026-12-14T02:28:59Z",
+      "fuente": "fast_flights",
+      "viaje_id": "scl-fra-2027-03",
       "mensaje": "calendario abortado: RuntimeError: No flights found:\n# Verifying your request...\n\nPlease wait while we verify your session.\n"
     }
   ]
