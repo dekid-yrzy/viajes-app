@@ -1,5 +1,5 @@
 {
-  "ultima_corrida": "2026-12-15T08:40:02Z",
+  "ultima_corrida": "2026-12-16T05:02:01Z",
   "tipos_cambio": "mindicador",
   "fuentes": {
     "travelpayouts": {
@@ -25,7 +25,7 @@
   },
   "serpapi_uso": {
     "mes": "2026-12",
-    "usadas": 39
+    "usadas": 42
   },
   "viajes": {
     "scl-fra-2027-03": {
@@ -96,6 +96,12 @@
     },
     {
       "fecha": "2026-12-15T08:40:02Z",
+      "fuente": "fast_flights",
+      "viaje_id": "scl-mad-2027-03",
+      "mensaje": "calendario abortado: RuntimeError: No flights found:\n# Verifying your request...\n\nPlease wait while we verify your session.\n"
+    },
+    {
+      "fecha": "2026-12-16T05:02:01Z",
       "fuente": "fast_flights",
       "viaje_id": "scl-mad-2027-03",
       "mensaje": "calendario abortado: RuntimeError: No flights found:\n# Verifying your request...\n\nPlease wait while we verify your session.\n"

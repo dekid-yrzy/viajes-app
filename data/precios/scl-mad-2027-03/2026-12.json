@@ -637,6 +637,49 @@
         650,
         950
       ]
+    },
+    {
+      "capturado": "2026-12-16T05:02:01Z",
+      "fuente": "serpapi",
+      "salida": "2027-03-05",
+      "regreso": "2027-03-22",
+      "origen": "SCL",
+      "destino": "MAD",
+      "precio": {
+        "monto": 707.0,
+        "moneda": "USD",
+        "clp": 723869
+      },
+      "escalas": 1,
+      "duracion_min": 1070,
+      "aerolineas": [
+        "LATAM"
+      ],
+      "self_transfer": false,
+      "tramos": [
+        {
+          "origen": "SCL",
+          "destino": "GRU",
+          "salida": "2027-03-05 15:50",
+          "llegada": "2027-03-05 19:50",
+          "aerolinea": "LATAM",
+          "vuelo": "LA 8155"
+        },
+        {
+          "origen": "GRU",
+          "destino": "MAD",
+          "salida": "2027-03-05 23:35",
+          "llegada": "2027-03-06 13:40",
+          "aerolinea": "LATAM",
+          "vuelo": "LA 8066"
+        }
+      ],
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=cl&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDU0NMcgcIARIDTUFEGh4SCjIwMjctMDMtMjJqBwgBEgNNQURyBwgBEgNTQ0xAAUgBcAGYAQE&tfu=EgIIAQ",
+      "nivel": "typical",
+      "rango_tipico": [
+        660,
+        970
+      ]
     }
   ]
 }
