@@ -1,12 +1,24 @@
 {
-  "generado": "2026-12-18T16:46:44Z",
+  "generado": "2026-12-22T17:58:15Z",
   "estadia_dias": 17,
   "completo": false,
   "fechas": {
+    "2027-03-01": {
+      "regreso": "2027-03-18",
+      "monto": 963.0,
+      "clp": 975298,
+      "nivel": "typical"
+    },
     "2027-03-03": {
       "regreso": "2027-03-20",
-      "monto": 1089.0,
-      "clp": 1104965,
+      "monto": 1188.0,
+      "clp": 1203171,
+      "nivel": "typical"
+    },
+    "2027-03-05": {
+      "regreso": "2027-03-22",
+      "monto": 980.0,
+      "clp": 992515,
       "nivel": "typical"
     }
   },
