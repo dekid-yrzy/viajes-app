@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-18T16:46:44Z",
+  "generado": "2026-12-26T16:51:40Z",
   "estadia_dias": 17,
   "completo": false,
   "fechas": {
-    "2027-03-02": {
-      "regreso": "2027-03-19",
-      "monto": 2057.0,
-      "clp": 2087156,
+    "2027-03-03": {
+      "regreso": "2027-03-20",
+      "monto": 1967.0,
+      "clp": 2000537,
       "nivel": "typical"
     }
   },
-  "errores": 4
+  "errores": 5
 }
